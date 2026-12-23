@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Safwan Adnan",
-  description: "Co-founder and CEO of Workflow",
+  description: "Co-founder and CEO of WhatFlow",
 };
 
 export default function RootLayout({
