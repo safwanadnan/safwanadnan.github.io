@@ -1,17 +1,8 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono } from "next/font/google";
-import { SoundProvider } from "@/components/SoundManager";
-import "./globals.css";
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-jetbrains-mono",
-});
 
 export const metadata: Metadata = {
-  title: "Safwan Adnan | Portfolio",
-  description: "A terminal-themed portfolio showcasing my technical and design skills",
+  title: "Safwan Adnan",
+  description: "Co-founder and CEO of Workflow",
 };
 
 export default function RootLayout({
@@ -21,11 +12,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${jetbrainsMono.variable}`}>
-        <SoundProvider>
-          {children}
-        </SoundProvider>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
